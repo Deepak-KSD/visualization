@@ -1,0 +1,501 @@
+Timestamp,Name,Age,Gender,Certificate_Platform,Content_Type,University_Platform,Subscription_Plan,Experience_Rating,Short_Course_Platform,Experience_Level
+2025-08-13 03:49:00,Drew Hernandez,18-25,Female,Khan Academy,Personal Development,Udemy,Monthly,Average,Udemy,2
+2025-01-10 05:26:00,Robin Johnson,46+,Female,Pluralsight,Personal Development,Khan Academy,Pay-per-course,Poor,edX,1
+2025-04-06 01:23:00,River Smith,36-45,Male,edX,Personal Development,Udemy,Pay-per-course,Average,edX,2
+2025-09-04 05:28:00,Charlie Miller,26-35,Female,LinkedIn Learning,Personal Development,Pluralsight,Pay-per-course,Better,LinkedIn Learning,3
+2025-02-07 11:09:00,Morgan Williams,18-25,Female,Coursera,Personal Development,edX,Monthly,Better,Udemy,3
+2025-05-21 04:38:00,Jamie Martinez,18-25,Male,LinkedIn Learning,Personal Development,Pluralsight,Monthly,Average,Udemy,2
+2025-01-06 19:50:00,Sky Khan,18-25,Female,Pluralsight,Personal Development,edX,Monthly,Better,LinkedIn Learning,3
+2025-10-23 22:31:00,Morgan Smith,36-45,Female,Pluralsight,Personal Development,Pluralsight,Pay-per-course,Poor,Udemy,1
+2025-05-06 20:16:00,Robin Khan,26-35,Female,Coursera,Personal Development,Khan Academy,Free tier,Better,Khan Academy,3
+2025-03-14 00:15:00,Jamie Johnson,36-45,Female,Udemy,Personal Development,LinkedIn Learning,Pay-per-course,Excellent,edX,4
+2025-03-23 05:59:00,Avery Patel,18-25,Female,Coursera,Personal Development,Khan Academy,Quarterly,Average,Udemy,2
+2025-10-27 16:55:00,Charlie Lopez,46+,Male,Khan Academy,Academic Subjects,Udemy,Yearly,Better,LinkedIn Learning,3
+2025-01-24 00:54:00,Drew Patel,36-45,Female,edX,Personal Development,Khan Academy,Yearly,Average,Coursera,2
+2025-04-21 22:17:00,Robin Miller,18-25,Female,Udemy,Personal Development,Coursera,Pay-per-course,Poor,LinkedIn Learning,1
+2025-02-14 22:47:00,Jordan Garcia,18-25,Male,Coursera,Technical Courses,Udemy,Quarterly,Average,Khan Academy,2
+2025-08-02 10:56:00,Phoenix Garcia,18-25,Male,LinkedIn Learning,Technical Courses,Pluralsight,Monthly,Better,LinkedIn Learning,3
+2025-04-09 12:28:00,Jordan Johnson,18-25,Male,Udemy,Hobby-Based Learning,Udemy,Monthly,Better,LinkedIn Learning,3
+2025-03-27 02:44:00,Morgan Patel,26-35,Female,Udemy,Personal Development,LinkedIn Learning,Free tier,Average,Pluralsight,2
+2025-04-26 14:13:00,Charlie Garcia,26-35,Other,Coursera,Hobby-Based Learning,edX,Pay-per-course,Excellent,LinkedIn Learning,4
+2025-07-12 00:46:00,Phoenix Davis,18-25,Male,Udemy,Technical Courses,Pluralsight,Monthly,Better,Udemy,3
+2025-04-14 23:53:00,Avery Hernandez,26-35,Female,LinkedIn Learning,Personal Development,Udemy,Free tier,Excellent,Coursera,4
+2025-05-12 09:09:00,Winter Lee,18-25,Male,Pluralsight,Academic Subjects,Pluralsight,Pay-per-course,Better,Udemy,3
+2025-05-29 18:44:00,Sam Smith,18-25,Other,Udemy,Language Learning,Pluralsight,Monthly,Better,Udemy,3
+2025-08-25 16:16:00,Robin Jones,18-25,Female,Pluralsight,Personal Development,Pluralsight,Monthly,Average,Udemy,2
+2025-06-26 02:47:00,Sam Miller,26-35,Female,LinkedIn Learning,Academic Subjects,edX,Quarterly,Average,Khan Academy,2
+2025-01-21 15:04:00,Winter Hernandez,36-45,Male,Coursera,Technical Courses,Khan Academy,Quarterly,Excellent,Pluralsight,4
+2025-05-05 00:24:00,Avery Khan,18-25,Male,edX,Technical Courses,Pluralsight,Yearly,Average,Udemy,2
+2025-03-21 12:11:00,Jamie Lopez,26-35,Male,Udemy,Personal Development,Coursera,Monthly,Excellent,LinkedIn Learning,4
+2025-01-03 11:31:00,Taylor Lopez,26-35,Male,edX,Professional Skills,LinkedIn Learning,Free tier,Better,Coursera,3
+2025-02-21 10:14:00,Casey Williams,18-25,Female,LinkedIn Learning,Academic Subjects,edX,Monthly,Average,Udemy,2
+2025-04-19 14:50:00,Robin Garcia,26-35,Female,Udemy,Personal Development,Udemy,Quarterly,Poor,Pluralsight,1
+2025-01-13 05:36:00,Taylor Patel,18-25,Other,Pluralsight,Hobby-Based Learning,edX,Monthly,Average,Udemy,2
+2025-10-11 12:51:00,Sky Lopez,18-25,Other,Khan Academy,Technical Courses,Udemy,Yearly,Excellent,LinkedIn Learning,4
+2025-06-26 23:15:00,Jamie Patel,46+,Female,edX,Personal Development,edX,Yearly,Better,Khan Academy,3
+2025-04-25 01:46:00,Taylor Hernandez,46+,Female,Udemy,Technical Courses,Udemy,Yearly,Average,edX,2
+2025-03-08 12:50:00,Avery Lopez,36-45,Female,edX,Personal Development,Pluralsight,Pay-per-course,Average,edX,2
+2025-10-14 17:48:00,Charlie Martinez,18-25,Female,Udemy,Personal Development,Khan Academy,Monthly,Average,Udemy,2
+2025-01-14 00:09:00,Morgan Garcia,18-25,Male,Coursera,Technical Courses,Udemy,Monthly,Better,Udemy,3
+2025-03-29 09:29:00,Jordan Martinez,26-35,Male,Pluralsight,Technical Courses,Udemy,Quarterly,Average,Khan Academy,2
+2025-08-02 09:27:00,Sam Patel,26-35,Male,edX,Technical Courses,Coursera,Pay-per-course,Excellent,Khan Academy,4
+2025-05-05 21:23:00,Phoenix Williams,18-25,Female,Khan Academy,Personal Development,Udemy,Monthly,Average,Udemy,2
+2025-07-14 00:34:00,Alex Rodriguez,26-35,Female,Khan Academy,Personal Development,Coursera,Free tier,Average,edX,2
+2025-01-27 16:18:00,Morgan Johnson,18-25,Male,LinkedIn Learning,Technical Courses,LinkedIn Learning,Quarterly,Better,Khan Academy,3
+2025-07-26 15:37:00,Robin Johnson,46+,Female,Udemy,Hobby-Based Learning,Pluralsight,Yearly,Better,LinkedIn Learning,3
+2025-02-08 12:29:00,Jamie Jones,18-25,Female,edX,Academic Subjects,Coursera,Quarterly,Excellent,LinkedIn Learning,4
+2025-09-07 12:30:00,Charlie Smith,26-35,Male,LinkedIn Learning,Personal Development,Khan Academy,Free tier,Better,LinkedIn Learning,3
+2025-07-20 15:27:00,Morgan Lee,18-25,Male,edX,Technical Courses,Pluralsight,Monthly,Poor,Udemy,1
+2025-01-08 11:53:00,Casey Hernandez,26-35,Female,Udemy,Personal Development,Coursera,Quarterly,Better,Udemy,3
+2025-01-01 14:03:00,Phoenix Williams,26-35,Female,Khan Academy,Personal Development,Pluralsight,Free tier,Average,Pluralsight,2
+2025-04-04 21:52:00,Taylor Patel,18-25,Female,Coursera,Personal Development,Pluralsight,Monthly,Poor,Udemy,1
+2025-04-13 23:57:00,Drew Khan,46+,Female,Khan Academy,Personal Development,Pluralsight,Yearly,Excellent,LinkedIn Learning,4
+2025-10-22 21:30:00,Phoenix Brown,36-45,Female,LinkedIn Learning,Personal Development,LinkedIn Learning,Yearly,Better,Coursera,3
+2025-04-19 02:52:00,Robin Smith,46+,Female,Pluralsight,Personal Development,Khan Academy,Monthly,Excellent,LinkedIn Learning,4
+2025-10-18 17:08:00,Avery Johnson,36-45,Female,Coursera,Personal Development,edX,Free tier,Better,edX,3
+2025-02-27 03:38:00,Phoenix Smith,26-35,Female,LinkedIn Learning,Personal Development,edX,Pay-per-course,Better,Pluralsight,3
+2025-02-01 11:35:00,Sam Hernandez,46+,Male,Udemy,Academic Subjects,Coursera,Monthly,Average,LinkedIn Learning,2
+2025-02-01 02:03:00,Winter Jones,18-25,Male,Coursera,Technical Courses,Pluralsight,Monthly,Average,Pluralsight,2
+2025-10-27 21:29:00,Jordan Johnson,18-25,Male,LinkedIn Learning,Language Learning,Coursera,Monthly,Excellent,Udemy,4
+2025-02-04 08:41:00,Casey Rodriguez,18-25,Female,Udemy,Personal Development,LinkedIn Learning,Monthly,Average,Pluralsight,2
+2025-05-22 12:52:00,Taylor Miller,18-25,Female,Khan Academy,Personal Development,LinkedIn Learning,Quarterly,Excellent,Udemy,4
+2025-01-20 06:27:00,Winter Davis,18-25,Female,Pluralsight,Personal Development,Udemy,Monthly,Better,Udemy,3
+2025-10-28 06:46:00,Morgan Martinez,18-25,Male,Udemy,Technical Courses,LinkedIn Learning,Pay-per-course,Average,Udemy,2
+2025-04-16 17:56:00,Drew Jones,36-45,Male,edX,Technical Courses,Udemy,Quarterly,Better,Pluralsight,3
+2025-06-26 16:42:00,Morgan Martinez,18-25,Male,Udemy,Technical Courses,Khan Academy,Monthly,Better,Udemy,3
+2025-06-24 03:43:00,Morgan Johnson,18-25,Male,Udemy,Technical Courses,Coursera,Monthly,Average,Udemy,2
+2025-04-19 22:28:00,Avery Rodriguez,26-35,Female,Pluralsight,Language Learning,Khan Academy,Monthly,Excellent,edX,4
+2025-04-17 06:17:00,Taylor Miller,18-25,Male,edX,Academic Subjects,LinkedIn Learning,Monthly,Better,Udemy,3
+2025-01-02 03:27:00,Jamie Lopez,36-45,Male,LinkedIn Learning,Technical Courses,Khan Academy,Free tier,Average,Udemy,2
+2025-01-10 23:13:00,Robin Patel,18-25,Female,LinkedIn Learning,Language Learning,Khan Academy,Quarterly,Better,edX,3
+2025-06-08 12:39:00,Avery Khan,46+,Male,Udemy,Professional Skills,Khan Academy,Yearly,Excellent,LinkedIn Learning,4
+2025-10-23 08:05:00,Phoenix Martinez,36-45,Female,edX,Academic Subjects,LinkedIn Learning,Quarterly,Average,Pluralsight,2
+2025-09-11 03:52:00,Winter Johnson,18-25,Female,edX,Technical Courses,Pluralsight,Monthly,Excellent,Udemy,4
+2025-01-11 13:56:00,Jordan Hernandez,18-25,Male,Pluralsight,Technical Courses,Khan Academy,Monthly,Average,Udemy,2
+2025-07-25 05:11:00,Avery Hernandez,36-45,Female,Khan Academy,Professional Skills,Udemy,Monthly,Better,edX,3
+2025-05-07 22:49:00,Winter Brown,36-45,Female,LinkedIn Learning,Personal Development,LinkedIn Learning,Monthly,Better,Udemy,3
+2025-09-14 04:52:00,Jamie Jones,36-45,Female,Pluralsight,Professional Skills,Khan Academy,Quarterly,Average,Pluralsight,2
+2025-10-06 21:27:00,Charlie Davis,36-45,Male,Coursera,Technical Courses,Pluralsight,Quarterly,Average,Coursera,2
+2025-09-22 22:45:00,Drew Patel,18-25,Female,LinkedIn Learning,Personal Development,LinkedIn Learning,Monthly,Better,Udemy,3
+2025-10-18 21:50:00,Avery Jones,18-25,Female,Pluralsight,Personal Development,edX,Quarterly,Better,Udemy,3
+2025-06-19 14:40:00,Taylor Lee,18-25,Male,LinkedIn Learning,Technical Courses,Pluralsight,Monthly,Better,Khan Academy,3
+2025-08-26 11:35:00,Alex Davis,36-45,Male,Khan Academy,Hobby-Based Learning,Udemy,Free tier,Average,Coursera,2
+2025-08-19 04:57:00,Winter Williams,26-35,Other,Coursera,Hobby-Based Learning,Khan Academy,Quarterly,Excellent,edX,4
+2025-01-19 07:17:00,Taylor Brown,18-25,Female,Khan Academy,Professional Skills,edX,Monthly,Better,Udemy,3
+2025-07-16 10:13:00,Morgan Patel,18-25,Male,Coursera,Technical Courses,edX,Monthly,Excellent,Udemy,4
+2025-01-24 07:15:00,Taylor Martinez,18-25,Female,Udemy,Personal Development,LinkedIn Learning,Quarterly,Average,Udemy,2
+2025-01-14 17:22:00,Sky Khan,18-25,Male,Pluralsight,Technical Courses,edX,Quarterly,Better,Udemy,3
+2025-05-30 15:37:00,Avery Davis,36-45,Male,Coursera,Technical Courses,Udemy,Yearly,Better,Coursera,3
+2025-10-27 22:59:00,Winter Khan,26-35,Male,Khan Academy,Technical Courses,Udemy,Free tier,Average,Coursera,2
+2025-10-03 13:56:00,Winter Brown,36-45,Male,LinkedIn Learning,Personal Development,Coursera,Pay-per-course,Better,edX,3
+2025-06-11 02:31:00,Sam Brown,26-35,Male,Coursera,Language Learning,Udemy,Pay-per-course,Poor,Khan Academy,1
+2025-07-19 04:57:00,Drew Brown,18-25,Male,Pluralsight,Language Learning,Pluralsight,Monthly,Better,Udemy,3
+2025-09-29 16:50:00,Drew Khan,36-45,Female,Coursera,Personal Development,edX,Quarterly,Better,Coursera,3
+2025-06-02 01:46:00,Robin Khan,36-45,Male,edX,Technical Courses,Udemy,Yearly,Poor,Udemy,1
+2025-05-19 17:57:00,Sam Johnson,26-35,Male,LinkedIn Learning,Technical Courses,LinkedIn Learning,Yearly,Better,edX,3
+2025-03-29 17:00:00,Sky Patel,36-45,Female,Pluralsight,Personal Development,Coursera,Monthly,Better,Pluralsight,3
+2025-03-08 22:07:00,Morgan Brown,26-35,Male,Pluralsight,Language Learning,edX,Free tier,Poor,Coursera,1
+2025-02-05 15:58:00,Avery Garcia,26-35,Female,Udemy,Professional Skills,Coursera,Pay-per-course,Excellent,Udemy,4
+2025-10-24 20:20:00,River Rodriguez,26-35,Male,Khan Academy,Technical Courses,edX,Quarterly,Excellent,LinkedIn Learning,4
+2025-08-15 13:51:00,Jamie Davis,18-25,Male,Udemy,Hobby-Based Learning,LinkedIn Learning,Pay-per-course,Better,Udemy,3
+2025-09-05 05:17:00,Morgan Miller,18-25,Male,Pluralsight,Technical Courses,Coursera,Monthly,Poor,Coursera,1
+2025-05-27 04:58:00,Jordan Khan,18-25,Male,LinkedIn Learning,Technical Courses,Khan Academy,Free tier,Better,Coursera,3
+2025-01-13 21:26:00,Charlie Garcia,26-35,Male,Coursera,Technical Courses,Pluralsight,Pay-per-course,Better,Udemy,3
+2025-06-20 16:42:00,Casey Lee,18-25,Male,Coursera,Technical Courses,Pluralsight,Monthly,Average,Udemy,2
+2025-06-17 19:29:00,Phoenix Rodriguez,26-35,Male,LinkedIn Learning,Technical Courses,edX,Yearly,Better,Coursera,3
+2025-02-02 12:02:00,Phoenix Garcia,46+,Male,Pluralsight,Technical Courses,Khan Academy,Free tier,Better,LinkedIn Learning,3
+2025-01-05 08:39:00,Jordan Patel,18-25,Male,Coursera,Technical Courses,Coursera,Monthly,Better,Udemy,3
+2025-07-29 01:05:00,Alex Martinez,26-35,Male,Coursera,Academic Subjects,Khan Academy,Quarterly,Better,LinkedIn Learning,3
+2025-05-22 08:16:00,Phoenix Johnson,36-45,Male,Coursera,Professional Skills,Khan Academy,Pay-per-course,Better,Pluralsight,3
+2025-09-10 03:42:00,Winter Lopez,18-25,Female,Khan Academy,Personal Development,Coursera,Monthly,Excellent,Udemy,4
+2025-08-16 12:29:00,Jordan Jones,18-25,Female,Khan Academy,Hobby-Based Learning,LinkedIn Learning,Monthly,Average,Udemy,2
+2025-10-28 04:56:00,Sam Miller,18-25,Male,edX,Hobby-Based Learning,Khan Academy,Monthly,Better,Khan Academy,3
+2025-03-22 05:47:00,Alex Davis,18-25,Female,Udemy,Personal Development,Khan Academy,Monthly,Excellent,Udemy,4
+2025-10-02 07:09:00,Winter Johnson,46+,Female,LinkedIn Learning,Personal Development,LinkedIn Learning,Yearly,Better,LinkedIn Learning,3
+2025-06-08 03:28:00,Taylor Jones,36-45,Male,LinkedIn Learning,Technical Courses,Khan Academy,Pay-per-course,Better,Coursera,3
+2025-06-05 10:41:00,Winter Lee,26-35,Female,LinkedIn Learning,Professional Skills,Khan Academy,Monthly,Better,Coursera,3
+2025-06-11 14:54:00,Morgan Jones,36-45,Female,edX,Academic Subjects,Khan Academy,Quarterly,Better,Khan Academy,3
+2025-03-14 09:49:00,Phoenix Miller,36-45,Male,Khan Academy,Academic Subjects,Pluralsight,Pay-per-course,Excellent,LinkedIn Learning,4
+2025-02-06 14:41:00,Jamie Brown,18-25,Male,Pluralsight,Technical Courses,Udemy,Yearly,Better,Udemy,3
+2025-03-13 19:30:00,Jordan Patel,36-45,Female,Pluralsight,Personal Development,LinkedIn Learning,Pay-per-course,Excellent,Coursera,4
+2025-01-21 11:50:00,Phoenix Jones,26-35,Female,edX,Personal Development,Khan Academy,Monthly,Poor,edX,1
+2025-07-30 12:22:00,Charlie Williams,36-45,Male,Pluralsight,Hobby-Based Learning,Pluralsight,Yearly,Poor,Udemy,1
+2025-06-24 19:39:00,Robin Williams,36-45,Male,LinkedIn Learning,Academic Subjects,LinkedIn Learning,Quarterly,Better,Khan Academy,3
+2025-04-26 14:36:00,Robin Garcia,18-25,Male,Udemy,Technical Courses,edX,Yearly,Average,Khan Academy,2
+2025-10-11 23:15:00,Sky Rodriguez,18-25,Female,Coursera,Personal Development,edX,Monthly,Average,Udemy,2
+2025-04-09 12:19:00,Avery Khan,18-25,Female,Khan Academy,Personal Development,Khan Academy,Monthly,Average,Coursera,2
+2025-03-30 15:37:00,Charlie Williams,26-35,Male,Khan Academy,Professional Skills,Pluralsight,Yearly,Average,edX,2
+2025-05-23 21:17:00,Taylor Lee,36-45,Male,edX,Hobby-Based Learning,Pluralsight,Yearly,Poor,edX,1
+2025-05-31 02:54:00,Casey Lopez,36-45,Female,Khan Academy,Academic Subjects,LinkedIn Learning,Pay-per-course,Excellent,Khan Academy,4
+2025-08-10 02:11:00,Robin Martinez,18-25,Male,LinkedIn Learning,Technical Courses,LinkedIn Learning,Quarterly,Average,edX,2
+2025-01-03 07:30:00,Sam Patel,26-35,Male,Pluralsight,Hobby-Based Learning,Pluralsight,Pay-per-course,Better,Pluralsight,3
+2025-06-30 23:14:00,Jordan Johnson,26-35,Female,LinkedIn Learning,Personal Development,LinkedIn Learning,Pay-per-course,Better,Udemy,3
+2025-04-19 10:28:00,Sky Lee,18-25,Female,edX,Personal Development,Pluralsight,Monthly,Excellent,Udemy,4
+2025-04-07 19:51:00,Phoenix Lee,18-25,Female,LinkedIn Learning,Personal Development,Udemy,Pay-per-course,Poor,Pluralsight,1
+2025-01-17 18:21:00,Taylor Martinez,18-25,Female,Pluralsight,Hobby-Based Learning,Pluralsight,Monthly,Excellent,Udemy,4
+2025-04-22 03:43:00,Robin Williams,46+,Male,Udemy,Technical Courses,edX,Yearly,Better,LinkedIn Learning,3
+2025-10-26 08:06:00,Charlie Khan,18-25,Male,edX,Technical Courses,LinkedIn Learning,Monthly,Better,Khan Academy,3
+2025-04-28 07:06:00,Alex Lee,26-35,Female,Udemy,Personal Development,Pluralsight,Quarterly,Better,edX,3
+2025-01-15 14:24:00,Avery Miller,36-45,Male,Coursera,Technical Courses,Pluralsight,Quarterly,Excellent,LinkedIn Learning,4
+2025-07-12 17:04:00,Drew Rodriguez,18-25,Male,Udemy,Technical Courses,LinkedIn Learning,Monthly,Average,Udemy,2
+2025-05-02 06:35:00,Jamie Garcia,46+,Male,Coursera,Technical Courses,Udemy,Yearly,Better,Pluralsight,3
+2025-07-09 20:02:00,Jordan Williams,46+,Male,Coursera,Language Learning,Udemy,Yearly,Better,Coursera,3
+2025-03-26 08:44:00,Charlie Martinez,18-25,Male,Udemy,Academic Subjects,LinkedIn Learning,Monthly,Better,Udemy,3
+2025-09-22 15:24:00,Jordan Williams,26-35,Male,edX,Technical Courses,Coursera,Yearly,Excellent,Coursera,4
+2025-02-13 10:35:00,Sam Rodriguez,18-25,Male,Pluralsight,Technical Courses,LinkedIn Learning,Monthly,Average,edX,2
+2025-06-02 13:42:00,Taylor Williams,18-25,Male,LinkedIn Learning,Hobby-Based Learning,LinkedIn Learning,Monthly,Excellent,Udemy,4
+2025-08-25 20:14:00,River Khan,18-25,Female,LinkedIn Learning,Technical Courses,Udemy,Yearly,Poor,Udemy,1
+2025-04-19 22:07:00,Casey Khan,26-35,Female,Pluralsight,Personal Development,Udemy,Quarterly,Poor,LinkedIn Learning,1
+2025-05-13 16:11:00,Charlie Williams,26-35,Female,Coursera,Personal Development,LinkedIn Learning,Yearly,Poor,edX,1
+2025-06-04 04:38:00,Robin Davis,18-25,Female,Coursera,Personal Development,LinkedIn Learning,Monthly,Average,Pluralsight,2
+2025-05-14 13:43:00,Sam Khan,18-25,Female,edX,Technical Courses,LinkedIn Learning,Pay-per-course,Better,LinkedIn Learning,3
+2025-01-04 00:11:00,Sky Williams,46+,Male,Khan Academy,Technical Courses,Udemy,Yearly,Poor,LinkedIn Learning,1
+2025-03-06 02:33:00,Jamie Martinez,18-25,Female,Udemy,Technical Courses,LinkedIn Learning,Monthly,Poor,Udemy,1
+2025-03-17 00:34:00,River Khan,18-25,Female,Coursera,Personal Development,LinkedIn Learning,Pay-per-course,Excellent,Udemy,4
+2025-01-23 20:27:00,Taylor Miller,26-35,Female,LinkedIn Learning,Personal Development,Khan Academy,Yearly,Excellent,Khan Academy,4
+2025-03-07 21:57:00,Drew Lopez,46+,Male,edX,Personal Development,Coursera,Free tier,Excellent,LinkedIn Learning,4
+2025-07-21 05:05:00,Casey Jones,18-25,Male,Udemy,Technical Courses,edX,Monthly,Excellent,Udemy,4
+2025-02-15 15:16:00,Phoenix Martinez,26-35,Male,edX,Academic Subjects,Coursera,Yearly,Better,Udemy,3
+2025-07-25 08:40:00,Jordan Brown,36-45,Male,Udemy,Language Learning,Khan Academy,Monthly,Average,Coursera,2
+2025-06-23 00:45:00,Jordan Khan,18-25,Female,Udemy,Personal Development,edX,Pay-per-course,Average,Udemy,2
+2025-04-28 08:45:00,Sam Rodriguez,36-45,Female,Pluralsight,Language Learning,LinkedIn Learning,Yearly,Better,Khan Academy,3
+2025-03-05 12:15:00,Winter Smith,18-25,Male,Coursera,Technical Courses,Khan Academy,Monthly,Average,Udemy,2
+2025-10-14 00:47:00,Taylor Smith,26-35,Other,edX,Academic Subjects,LinkedIn Learning,Free tier,Better,Udemy,3
+2025-01-16 10:54:00,Winter Khan,26-35,Female,edX,Technical Courses,Udemy,Free tier,Poor,Pluralsight,1
+2025-04-26 03:45:00,Alex Hernandez,26-35,Male,Pluralsight,Technical Courses,Pluralsight,Free tier,Average,edX,2
+2025-02-13 03:00:00,Robin Khan,18-25,Male,LinkedIn Learning,Academic Subjects,Khan Academy,Free tier,Better,Udemy,3
+2025-04-29 05:18:00,Winter Davis,36-45,Male,LinkedIn Learning,Technical Courses,Udemy,Quarterly,Better,LinkedIn Learning,3
+2025-04-27 16:09:00,Avery Davis,18-25,Male,Coursera,Technical Courses,Khan Academy,Pay-per-course,Better,Udemy,3
+2025-02-14 22:19:00,Winter Garcia,18-25,Male,Coursera,Technical Courses,Khan Academy,Monthly,Better,Udemy,3
+2025-02-03 10:03:00,Charlie Williams,18-25,Male,Khan Academy,Hobby-Based Learning,Udemy,Monthly,Poor,Udemy,1
+2025-06-25 23:42:00,Sam Miller,26-35,Male,Pluralsight,Technical Courses,edX,Yearly,Average,edX,2
+2025-05-28 22:37:00,Sam Rodriguez,26-35,Male,LinkedIn Learning,Technical Courses,Coursera,Yearly,Excellent,edX,4
+2025-08-25 12:26:00,Morgan Brown,18-25,Female,Udemy,Language Learning,LinkedIn Learning,Free tier,Better,Udemy,3
+2025-05-29 17:17:00,Phoenix Patel,26-35,Male,edX,Technical Courses,Khan Academy,Monthly,Average,Khan Academy,2
+2025-04-12 14:20:00,Phoenix Martinez,18-25,Female,Coursera,Personal Development,LinkedIn Learning,Monthly,Excellent,Khan Academy,4
+2025-05-14 22:44:00,Jordan Williams,26-35,Male,edX,Technical Courses,Pluralsight,Monthly,Average,Coursera,2
+2025-07-18 10:45:00,Jamie Smith,18-25,Other,edX,Personal Development,Udemy,Monthly,Better,Udemy,3
+2025-07-29 00:31:00,Robin Davis,26-35,Male,Khan Academy,Technical Courses,LinkedIn Learning,Monthly,Average,Khan Academy,2
+2025-03-14 11:22:00,Jordan Martinez,18-25,Male,LinkedIn Learning,Language Learning,Udemy,Pay-per-course,Better,Udemy,3
+2025-01-31 01:35:00,Sky Brown,46+,Other,Coursera,Technical Courses,LinkedIn Learning,Yearly,Better,LinkedIn Learning,3
+2025-03-02 07:26:00,Sky Rodriguez,18-25,Female,edX,Personal Development,Coursera,Monthly,Average,Udemy,2
+2025-09-18 05:54:00,Winter Johnson,18-25,Female,Coursera,Personal Development,Coursera,Monthly,Excellent,Udemy,4
+2025-01-23 14:42:00,Jamie Jones,18-25,Male,Udemy,Technical Courses,Coursera,Monthly,Better,Udemy,3
+2025-03-08 08:12:00,Jamie Smith,46+,Male,Khan Academy,Professional Skills,Coursera,Yearly,Average,Khan Academy,2
+2025-03-12 02:28:00,Morgan Williams,36-45,Female,Udemy,Personal Development,Coursera,Pay-per-course,Average,Coursera,2
+2025-02-12 21:32:00,Morgan Lee,18-25,Female,Coursera,Personal Development,Coursera,Monthly,Average,Udemy,2
+2025-06-14 23:32:00,Phoenix Hernandez,26-35,Female,Coursera,Professional Skills,Udemy,Monthly,Poor,Coursera,1
+2025-09-05 23:47:00,Sky Brown,36-45,Female,LinkedIn Learning,Personal Development,Khan Academy,Pay-per-course,Better,LinkedIn Learning,3
+2025-09-22 04:52:00,Avery Davis,26-35,Male,edX,Technical Courses,LinkedIn Learning,Quarterly,Excellent,Coursera,4
+2025-03-30 20:55:00,Drew Smith,26-35,Female,edX,Personal Development,Coursera,Yearly,Better,Khan Academy,3
+2025-05-29 05:17:00,River Brown,18-25,Male,Udemy,Technical Courses,Udemy,Pay-per-course,Average,Udemy,2
+2025-10-10 15:07:00,Sky Johnson,18-25,Male,Khan Academy,Technical Courses,Udemy,Monthly,Poor,Udemy,1
+2025-01-14 09:01:00,Winter Khan,36-45,Male,Pluralsight,Technical Courses,Udemy,Monthly,Average,Pluralsight,2
+2025-07-16 15:27:00,Phoenix Smith,46+,Female,edX,Hobby-Based Learning,Khan Academy,Yearly,Better,LinkedIn Learning,3
+2025-07-11 08:27:00,Phoenix Hernandez,26-35,Male,LinkedIn Learning,Hobby-Based Learning,LinkedIn Learning,Quarterly,Better,Coursera,3
+2025-10-21 02:29:00,River Martinez,18-25,Male,Udemy,Technical Courses,Khan Academy,Pay-per-course,Average,Udemy,2
+2025-10-26 15:30:00,Drew Davis,18-25,Female,Udemy,Personal Development,edX,Monthly,Better,Udemy,3
+2025-08-16 07:44:00,Casey Lee,36-45,Male,Pluralsight,Language Learning,Udemy,Monthly,Excellent,Coursera,4
+2025-03-17 00:54:00,Sky Davis,36-45,Female,LinkedIn Learning,Academic Subjects,edX,Free tier,Better,edX,3
+2025-03-21 09:23:00,Drew Miller,36-45,Male,Khan Academy,Technical Courses,Pluralsight,Quarterly,Excellent,Pluralsight,4
+2025-06-05 03:59:00,Alex Rodriguez,36-45,Female,LinkedIn Learning,Technical Courses,Coursera,Yearly,Better,LinkedIn Learning,3
+2025-10-26 05:06:00,River Hernandez,26-35,Female,Khan Academy,Personal Development,Coursera,Pay-per-course,Better,edX,3
+2025-01-24 18:49:00,Morgan Johnson,18-25,Male,LinkedIn Learning,Technical Courses,Khan Academy,Monthly,Better,Udemy,3
+2025-03-18 19:01:00,Winter Khan,18-25,Male,LinkedIn Learning,Technical Courses,LinkedIn Learning,Quarterly,Better,Udemy,3
+2025-07-24 13:39:00,Drew Hernandez,36-45,Male,Coursera,Professional Skills,edX,Free tier,Average,Khan Academy,2
+2025-07-23 17:18:00,Alex Jones,26-35,Male,Udemy,Professional Skills,LinkedIn Learning,Pay-per-course,Average,Coursera,2
+2025-01-28 23:59:00,Charlie Jones,18-25,Other,LinkedIn Learning,Hobby-Based Learning,Khan Academy,Quarterly,Average,Udemy,2
+2025-06-27 12:32:00,Drew Smith,18-25,Male,Pluralsight,Technical Courses,Coursera,Monthly,Better,Udemy,3
+2025-07-15 20:28:00,Charlie Davis,26-35,Female,LinkedIn Learning,Personal Development,LinkedIn Learning,Free tier,Average,Pluralsight,2
+2025-03-09 21:44:00,Charlie Smith,18-25,Male,edX,Technical Courses,LinkedIn Learning,Monthly,Excellent,Pluralsight,4
+2025-04-03 08:52:00,River Rodriguez,18-25,Female,Udemy,Personal Development,Coursera,Pay-per-course,Better,edX,3
+2025-08-01 02:35:00,Phoenix Smith,26-35,Female,edX,Personal Development,edX,Quarterly,Better,Pluralsight,3
+2025-06-17 09:04:00,Charlie Patel,26-35,Female,Udemy,Academic Subjects,Coursera,Monthly,Average,LinkedIn Learning,2
+2025-05-13 23:21:00,Jamie Patel,26-35,Male,edX,Technical Courses,LinkedIn Learning,Yearly,Excellent,Khan Academy,4
+2025-08-06 18:59:00,Phoenix Rodriguez,18-25,Male,LinkedIn Learning,Technical Courses,edX,Quarterly,Excellent,LinkedIn Learning,4
+2025-03-31 08:48:00,Drew Martinez,36-45,Male,LinkedIn Learning,Technical Courses,edX,Quarterly,Better,Udemy,3
+2025-10-12 22:59:00,Alex Rodriguez,18-25,Female,Coursera,Personal Development,Coursera,Yearly,Average,Udemy,2
+2025-03-31 20:44:00,Alex Rodriguez,18-25,Female,Pluralsight,Personal Development,LinkedIn Learning,Monthly,Better,Coursera,3
+2025-02-20 15:47:00,Phoenix Hernandez,36-45,Other,edX,Language Learning,Khan Academy,Monthly,Average,Coursera,2
+2025-04-06 20:29:00,Jordan Lopez,26-35,Male,Khan Academy,Technical Courses,LinkedIn Learning,Free tier,Average,Udemy,2
+2025-07-16 13:38:00,River Khan,36-45,Female,Coursera,Personal Development,Udemy,Pay-per-course,Better,Pluralsight,3
+2025-06-03 04:47:00,Charlie Hernandez,26-35,Female,edX,Personal Development,Pluralsight,Yearly,Better,LinkedIn Learning,3
+2025-04-20 10:56:00,Sky Lopez,26-35,Male,edX,Technical Courses,Khan Academy,Yearly,Better,Udemy,3
+2025-07-25 18:10:00,Morgan Davis,18-25,Male,Coursera,Hobby-Based Learning,edX,Monthly,Excellent,Udemy,4
+2025-05-30 15:21:00,Drew Garcia,18-25,Female,LinkedIn Learning,Personal Development,Khan Academy,Monthly,Better,Udemy,3
+2025-08-15 06:46:00,Alex Lee,18-25,Female,edX,Personal Development,edX,Pay-per-course,Better,Pluralsight,3
+2025-07-14 11:18:00,Sky Khan,18-25,Female,LinkedIn Learning,Personal Development,edX,Monthly,Average,Udemy,2
+2025-10-30 04:48:00,Charlie Smith,46+,Male,Coursera,Personal Development,Khan Academy,Quarterly,Excellent,LinkedIn Learning,4
+2025-10-07 09:45:00,Phoenix Jones,18-25,Female,LinkedIn Learning,Professional Skills,edX,Monthly,Poor,Khan Academy,1
+2025-07-18 11:41:00,Drew Lopez,36-45,Male,Udemy,Language Learning,edX,Yearly,Excellent,Pluralsight,4
+2025-03-31 01:14:00,Casey Garcia,26-35,Male,Khan Academy,Technical Courses,Udemy,Pay-per-course,Excellent,Coursera,4
+2025-10-04 12:04:00,Phoenix Hernandez,36-45,Male,edX,Technical Courses,LinkedIn Learning,Monthly,Average,LinkedIn Learning,2
+2025-10-31 16:11:00,Avery Johnson,26-35,Female,Pluralsight,Hobby-Based Learning,LinkedIn Learning,Pay-per-course,Better,Udemy,3
+2025-06-04 10:30:00,River Lopez,26-35,Female,Khan Academy,Personal Development,Pluralsight,Pay-per-course,Excellent,Udemy,4
+2025-03-23 23:52:00,Avery Patel,26-35,Female,LinkedIn Learning,Personal Development,Pluralsight,Monthly,Better,Khan Academy,3
+2025-10-14 05:26:00,River Smith,18-25,Male,edX,Technical Courses,Udemy,Yearly,Excellent,Coursera,4
+2025-01-14 19:42:00,Phoenix Lee,36-45,Female,LinkedIn Learning,Personal Development,Pluralsight,Pay-per-course,Excellent,Coursera,4
+2025-05-28 06:21:00,Sky Miller,18-25,Male,Udemy,Personal Development,Khan Academy,Monthly,Better,Udemy,3
+2025-07-08 02:21:00,Taylor Johnson,18-25,Female,Coursera,Academic Subjects,Coursera,Monthly,Average,Udemy,2
+2025-10-06 22:03:00,Taylor Brown,26-35,Male,edX,Hobby-Based Learning,Coursera,Free tier,Excellent,Khan Academy,4
+2025-10-03 02:03:00,Taylor Smith,18-25,Male,Udemy,Technical Courses,Coursera,Monthly,Better,Udemy,3
+2025-10-01 22:49:00,Sam Lopez,46+,Male,Udemy,Professional Skills,Udemy,Yearly,Average,LinkedIn Learning,2
+2025-09-17 09:21:00,Casey Rodriguez,46+,Male,edX,Professional Skills,Udemy,Yearly,Poor,Udemy,1
+2025-07-12 16:18:00,Charlie Davis,46+,Female,LinkedIn Learning,Personal Development,edX,Yearly,Better,LinkedIn Learning,3
+2025-08-24 17:30:00,River Williams,18-25,Female,Pluralsight,Personal Development,Coursera,Pay-per-course,Excellent,Coursera,4
+2025-05-21 10:49:00,Alex Miller,18-25,Male,Udemy,Technical Courses,Khan Academy,Monthly,Excellent,Udemy,4
+2025-08-21 03:16:00,Jamie Williams,46+,Female,Khan Academy,Language Learning,Pluralsight,Pay-per-course,Better,Udemy,3
+2025-01-11 16:17:00,Sky Khan,26-35,Male,Udemy,Technical Courses,Khan Academy,Monthly,Average,Khan Academy,2
+2025-01-15 09:27:00,Robin Garcia,46+,Female,Pluralsight,Personal Development,Pluralsight,Monthly,Average,LinkedIn Learning,2
+2025-02-10 01:42:00,Charlie Lee,46+,Female,LinkedIn Learning,Personal Development,Coursera,Yearly,Excellent,LinkedIn Learning,4
+2025-06-25 22:38:00,Jordan Brown,36-45,Female,LinkedIn Learning,Personal Development,Coursera,Pay-per-course,Average,Pluralsight,2
+2025-08-02 01:46:00,Jordan Lee,18-25,Male,Khan Academy,Technical Courses,Coursera,Monthly,Average,Udemy,2
+2025-03-24 11:14:00,Sam Khan,18-25,Female,Udemy,Personal Development,Udemy,Quarterly,Average,edX,2
+2025-04-01 16:57:00,Taylor Miller,36-45,Female,LinkedIn Learning,Technical Courses,Pluralsight,Yearly,Better,edX,3
+2025-07-07 11:38:00,Avery Williams,18-25,Male,Pluralsight,Technical Courses,Udemy,Monthly,Excellent,Udemy,4
+2025-08-26 05:06:00,Avery Khan,18-25,Male,edX,Technical Courses,Udemy,Monthly,Average,Pluralsight,2
+2025-11-03 08:01:00,River Davis,26-35,Female,Coursera,Personal Development,LinkedIn Learning,Yearly,Better,Khan Academy,3
+2025-02-25 21:52:00,Robin Lee,46+,Female,Coursera,Personal Development,Khan Academy,Yearly,Better,edX,3
+2025-08-13 16:59:00,Alex Martinez,26-35,Female,Coursera,Personal Development,Khan Academy,Yearly,Excellent,Coursera,4
+2025-08-22 05:38:00,Drew Khan,26-35,Female,Udemy,Personal Development,edX,Quarterly,Average,Pluralsight,2
+2025-10-20 14:49:00,Sam Williams,18-25,Female,Khan Academy,Personal Development,Udemy,Pay-per-course,Better,Udemy,3
+2025-05-28 19:44:00,Winter Davis,26-35,Male,LinkedIn Learning,Academic Subjects,Pluralsight,Free tier,Average,Khan Academy,2
+2025-07-25 21:54:00,Sky Khan,46+,Male,edX,Technical Courses,LinkedIn Learning,Yearly,Excellent,LinkedIn Learning,4
+2025-04-23 20:25:00,Drew Brown,18-25,Male,Pluralsight,Hobby-Based Learning,LinkedIn Learning,Monthly,Better,Udemy,3
+2025-08-27 23:28:00,Robin Hernandez,26-35,Female,edX,Technical Courses,Khan Academy,Yearly,Average,edX,2
+2025-09-08 18:49:00,Sky Khan,36-45,Male,Pluralsight,Professional Skills,Udemy,Pay-per-course,Better,Udemy,3
+2025-01-02 11:55:00,Avery Davis,36-45,Female,Udemy,Academic Subjects,edX,Monthly,Better,Pluralsight,3
+2025-01-03 17:08:00,River Miller,26-35,Female,Coursera,Hobby-Based Learning,Udemy,Monthly,Poor,LinkedIn Learning,1
+2025-02-28 10:57:00,Alex Lee,36-45,Female,Udemy,Personal Development,Coursera,Quarterly,Excellent,Udemy,4
+2025-02-18 23:18:00,Charlie Brown,18-25,Male,Khan Academy,Technical Courses,Udemy,Monthly,Average,Pluralsight,2
+2025-04-13 22:27:00,Sam Miller,18-25,Female,Khan Academy,Personal Development,Coursera,Yearly,Better,Udemy,3
+2025-04-10 07:31:00,Sam Martinez,36-45,Male,Pluralsight,Technical Courses,Coursera,Yearly,Better,Pluralsight,3
+2025-09-26 14:13:00,Sam Lopez,36-45,Female,LinkedIn Learning,Personal Development,edX,Yearly,Better,edX,3
+2025-10-09 00:01:00,Taylor Hernandez,36-45,Male,LinkedIn Learning,Language Learning,Pluralsight,Quarterly,Average,Udemy,2
+2025-01-20 10:02:00,Taylor Martinez,46+,Male,Pluralsight,Technical Courses,Khan Academy,Yearly,Excellent,LinkedIn Learning,4
+2025-03-04 15:36:00,Alex Patel,26-35,Female,Khan Academy,Personal Development,Udemy,Monthly,Better,Coursera,3
+2025-08-08 14:36:00,Alex Khan,26-35,Male,Khan Academy,Technical Courses,Coursera,Pay-per-course,Better,Pluralsight,3
+2025-05-16 23:00:00,Drew Patel,36-45,Male,Khan Academy,Personal Development,Udemy,Pay-per-course,Better,Coursera,3
+2025-06-17 23:07:00,Robin Johnson,26-35,Female,Udemy,Personal Development,Pluralsight,Free tier,Better,edX,3
+2025-01-23 17:37:00,Casey Lee,36-45,Female,Khan Academy,Personal Development,Khan Academy,Monthly,Poor,Khan Academy,1
+2025-03-09 10:59:00,River Davis,36-45,Female,edX,Hobby-Based Learning,Pluralsight,Yearly,Average,edX,2
+2025-04-25 16:56:00,Sky Brown,36-45,Female,Coursera,Personal Development,Khan Academy,Pay-per-course,Excellent,Khan Academy,4
+2025-03-14 06:02:00,Phoenix Jones,18-25,Female,Khan Academy,Hobby-Based Learning,LinkedIn Learning,Monthly,Average,Udemy,2
+2025-10-12 15:30:00,Winter Garcia,18-25,Male,Pluralsight,Technical Courses,Khan Academy,Monthly,Better,Udemy,3
+2025-10-16 13:55:00,Taylor Brown,18-25,Male,Coursera,Technical Courses,edX,Yearly,Excellent,Udemy,4
+2025-09-14 04:38:00,Sky Lopez,26-35,Male,Udemy,Academic Subjects,Pluralsight,Pay-per-course,Poor,Coursera,1
+2025-10-08 01:04:00,Jamie Hernandez,18-25,Female,Pluralsight,Personal Development,Coursera,Free tier,Better,Udemy,3
+2025-07-27 13:34:00,Drew Williams,26-35,Female,Coursera,Personal Development,LinkedIn Learning,Free tier,Better,Udemy,3
+2025-09-05 07:22:00,Alex Khan,26-35,Male,Pluralsight,Academic Subjects,edX,Pay-per-course,Better,Coursera,3
+2025-10-16 17:34:00,Sky Lopez,18-25,Male,Udemy,Technical Courses,Udemy,Monthly,Poor,Udemy,1
+2025-10-02 23:29:00,Drew Smith,26-35,Female,edX,Hobby-Based Learning,Pluralsight,Monthly,Poor,LinkedIn Learning,1
+2025-06-18 14:59:00,Charlie Johnson,18-25,Male,Udemy,Language Learning,Coursera,Monthly,Better,Udemy,3
+2025-02-21 18:45:00,Jamie Hernandez,18-25,Female,Udemy,Personal Development,Khan Academy,Pay-per-course,Excellent,Pluralsight,4
+2025-03-12 13:28:00,Winter Garcia,36-45,Female,Pluralsight,Technical Courses,Coursera,Monthly,Better,edX,3
+2025-06-02 07:47:00,Sky Johnson,18-25,Female,LinkedIn Learning,Personal Development,Udemy,Monthly,Better,Udemy,3
+2025-06-14 19:07:00,Drew Garcia,18-25,Male,Khan Academy,Technical Courses,LinkedIn Learning,Monthly,Poor,edX,1
+2025-07-25 15:53:00,Alex Davis,26-35,Female,Khan Academy,Personal Development,LinkedIn Learning,Yearly,Better,Pluralsight,3
+2025-02-21 15:35:00,River Hernandez,36-45,Female,edX,Personal Development,Pluralsight,Monthly,Average,Khan Academy,2
+2025-01-10 18:24:00,Phoenix Johnson,18-25,Female,edX,Academic Subjects,LinkedIn Learning,Yearly,Excellent,Udemy,4
+2025-10-16 05:55:00,Winter Williams,26-35,Female,Khan Academy,Personal Development,Pluralsight,Monthly,Excellent,Pluralsight,4
+2025-04-05 19:06:00,River Garcia,18-25,Female,LinkedIn Learning,Personal Development,Pluralsight,Pay-per-course,Better,Udemy,3
+2025-01-20 11:56:00,Charlie Lopez,18-25,Female,Khan Academy,Personal Development,Pluralsight,Yearly,Excellent,Udemy,4
+2025-09-27 16:53:00,Taylor Johnson,26-35,Male,LinkedIn Learning,Technical Courses,Khan Academy,Pay-per-course,Poor,Khan Academy,1
+2025-03-30 23:48:00,Alex Brown,26-35,Female,edX,Personal Development,edX,Pay-per-course,Better,Coursera,3
+2025-10-15 08:32:00,Alex Patel,26-35,Female,Coursera,Personal Development,Pluralsight,Quarterly,Average,Coursera,2
+2025-05-03 20:09:00,Alex Garcia,36-45,Male,Pluralsight,Academic Subjects,Pluralsight,Monthly,Excellent,LinkedIn Learning,4
+2025-06-12 01:05:00,Charlie Hernandez,46+,Female,edX,Personal Development,edX,Yearly,Average,Khan Academy,2
+2025-08-15 19:50:00,Winter Smith,26-35,Female,edX,Technical Courses,Coursera,Monthly,Better,Coursera,3
+2025-02-18 01:18:00,Jordan Davis,18-25,Female,Udemy,Personal Development,Pluralsight,Monthly,Excellent,Udemy,4
+2025-05-08 12:10:00,Jordan Hernandez,36-45,Male,Udemy,Professional Skills,Khan Academy,Monthly,Poor,Khan Academy,1
+2025-07-20 14:30:00,Jordan Patel,18-25,Male,Udemy,Technical Courses,LinkedIn Learning,Monthly,Average,edX,2
+2025-10-26 04:06:00,Jordan Rodriguez,26-35,Other,Pluralsight,Academic Subjects,LinkedIn Learning,Yearly,Better,Coursera,3
+2025-07-30 07:58:00,Phoenix Lopez,18-25,Female,Udemy,Technical Courses,Udemy,Monthly,Better,Udemy,3
+2025-02-15 12:17:00,Drew Johnson,18-25,Male,LinkedIn Learning,Professional Skills,Udemy,Quarterly,Average,Udemy,2
+2025-09-30 22:37:00,Drew Rodriguez,46+,Female,Khan Academy,Language Learning,LinkedIn Learning,Free tier,Average,LinkedIn Learning,2
+2025-02-24 21:43:00,Jamie Khan,36-45,Female,Coursera,Personal Development,LinkedIn Learning,Free tier,Average,LinkedIn Learning,2
+2025-01-15 21:40:00,Alex Lopez,26-35,Female,edX,Personal Development,Khan Academy,Free tier,Excellent,Pluralsight,4
+2025-03-23 15:31:00,Winter Patel,26-35,Female,LinkedIn Learning,Technical Courses,edX,Pay-per-course,Better,Udemy,3
+2025-08-25 18:03:00,Avery Lopez,18-25,Male,Coursera,Hobby-Based Learning,Udemy,Monthly,Poor,Udemy,1
+2025-01-26 00:11:00,Morgan Jones,18-25,Male,LinkedIn Learning,Technical Courses,edX,Monthly,Average,Udemy,2
+2025-03-06 05:42:00,Taylor Brown,18-25,Male,LinkedIn Learning,Technical Courses,Khan Academy,Pay-per-course,Average,Udemy,2
+2025-02-14 17:45:00,Alex Johnson,26-35,Female,edX,Hobby-Based Learning,LinkedIn Learning,Monthly,Average,Udemy,2
+2025-07-21 22:23:00,Avery Jones,36-45,Male,Khan Academy,Technical Courses,Pluralsight,Free tier,Better,Udemy,3
+2025-03-19 11:40:00,Avery Williams,26-35,Male,Udemy,Academic Subjects,edX,Free tier,Average,edX,2
+2025-10-20 09:25:00,Sam Khan,18-25,Male,Pluralsight,Academic Subjects,LinkedIn Learning,Monthly,Average,Udemy,2
+2025-01-01 20:00:00,Sam Martinez,46+,Female,Khan Academy,Personal Development,LinkedIn Learning,Yearly,Better,LinkedIn Learning,3
+2025-07-04 05:06:00,Taylor Garcia,36-45,Female,Pluralsight,Personal Development,Coursera,Monthly,Average,edX,2
+2025-11-01 16:33:00,Charlie Garcia,26-35,Male,edX,Language Learning,edX,Pay-per-course,Better,Khan Academy,3
+2025-02-08 13:14:00,Alex Patel,26-35,Male,edX,Technical Courses,Pluralsight,Yearly,Better,edX,3
+2025-02-04 08:35:00,Casey Rodriguez,26-35,Female,edX,Academic Subjects,edX,Monthly,Better,LinkedIn Learning,3
+2025-02-07 10:13:00,River Smith,18-25,Male,Coursera,Technical Courses,LinkedIn Learning,Monthly,Better,Udemy,3
+2025-09-07 20:23:00,Phoenix Lee,18-25,Male,Pluralsight,Technical Courses,Pluralsight,Monthly,Better,Khan Academy,3
+2025-05-02 05:46:00,Alex Lopez,36-45,Male,Khan Academy,Technical Courses,Khan Academy,Free tier,Excellent,Khan Academy,4
+2025-09-22 06:00:00,Morgan Garcia,18-25,Male,Khan Academy,Hobby-Based Learning,Coursera,Monthly,Better,LinkedIn Learning,3
+2025-09-15 18:36:00,Sam Khan,18-25,Male,LinkedIn Learning,Language Learning,LinkedIn Learning,Pay-per-course,Better,edX,3
+2025-10-09 05:07:00,River Miller,18-25,Female,LinkedIn Learning,Personal Development,Udemy,Monthly,Excellent,Udemy,4
+2025-08-27 06:27:00,Jamie Rodriguez,18-25,Male,LinkedIn Learning,Hobby-Based Learning,Udemy,Yearly,Better,Udemy,3
+2025-09-07 19:44:00,Avery Davis,36-45,Female,edX,Language Learning,Coursera,Quarterly,Average,Udemy,2
+2025-02-23 23:48:00,Jordan Lee,36-45,Male,Khan Academy,Technical Courses,Khan Academy,Pay-per-course,Average,edX,2
+2025-09-02 16:53:00,Morgan Johnson,26-35,Female,Pluralsight,Professional Skills,LinkedIn Learning,Free tier,Average,Khan Academy,2
+2025-03-05 04:42:00,Drew Patel,18-25,Female,edX,Technical Courses,edX,Monthly,Excellent,Udemy,4
+2025-07-28 19:12:00,Casey Hernandez,26-35,Male,Coursera,Technical Courses,Coursera,Yearly,Better,edX,3
+2025-03-11 22:05:00,Sam Martinez,26-35,Female,LinkedIn Learning,Personal Development,Khan Academy,Pay-per-course,Excellent,Coursera,4
+2025-02-27 08:53:00,Morgan Lee,18-25,Male,edX,Technical Courses,edX,Monthly,Better,Udemy,3
+2025-06-08 05:25:00,Alex Martinez,26-35,Other,edX,Professional Skills,Udemy,Free tier,Better,Udemy,3
+2025-08-09 10:33:00,Jamie Jones,18-25,Male,Coursera,Technical Courses,Udemy,Yearly,Poor,Udemy,1
+2025-07-26 21:37:00,Jordan Williams,26-35,Male,Udemy,Technical Courses,edX,Pay-per-course,Better,Khan Academy,3
+2025-04-26 08:22:00,Sky Khan,26-35,Male,Khan Academy,Technical Courses,Coursera,Pay-per-course,Better,LinkedIn Learning,3
+2025-07-14 09:43:00,Charlie Rodriguez,18-25,Other,Pluralsight,Technical Courses,Udemy,Monthly,Excellent,Coursera,4
+2025-04-14 08:23:00,Charlie Martinez,18-25,Female,Udemy,Personal Development,LinkedIn Learning,Monthly,Average,LinkedIn Learning,2
+2025-03-20 17:15:00,Phoenix Martinez,26-35,Female,LinkedIn Learning,Hobby-Based Learning,Pluralsight,Pay-per-course,Better,Khan Academy,3
+2025-10-07 08:52:00,Winter Patel,26-35,Male,edX,Academic Subjects,edX,Free tier,Better,Coursera,3
+2025-10-31 00:55:00,Jamie Lopez,36-45,Female,Coursera,Personal Development,edX,Yearly,Better,Coursera,3
+2025-03-04 06:10:00,Jordan Lopez,26-35,Male,Coursera,Personal Development,Udemy,Pay-per-course,Better,Pluralsight,3
+2025-05-10 00:56:00,Avery Brown,18-25,Female,Khan Academy,Personal Development,Coursera,Monthly,Better,LinkedIn Learning,3
+2025-09-13 12:08:00,Phoenix Hernandez,18-25,Male,Udemy,Academic Subjects,LinkedIn Learning,Monthly,Average,Udemy,2
+2025-07-21 14:37:00,Jordan Brown,26-35,Male,Khan Academy,Technical Courses,Coursera,Yearly,Better,Udemy,3
+2025-09-24 03:20:00,Sky Patel,18-25,Male,edX,Technical Courses,Khan Academy,Monthly,Better,Udemy,3
+2025-06-17 06:54:00,Jamie Miller,26-35,Male,Khan Academy,Technical Courses,Khan Academy,Monthly,Excellent,LinkedIn Learning,4
+2025-03-22 02:02:00,Sky Rodriguez,46+,Female,Pluralsight,Personal Development,Pluralsight,Monthly,Excellent,LinkedIn Learning,4
+2025-10-21 18:32:00,Morgan Garcia,26-35,Male,Coursera,Academic Subjects,Udemy,Quarterly,Average,edX,2
+2025-03-07 04:50:00,Sky Williams,18-25,Female,Coursera,Technical Courses,Udemy,Monthly,Average,Pluralsight,2
+2025-01-15 07:45:00,Alex Hernandez,26-35,Male,LinkedIn Learning,Professional Skills,Udemy,Free tier,Excellent,Udemy,4
+2025-06-09 02:06:00,River Patel,26-35,Female,LinkedIn Learning,Technical Courses,Pluralsight,Pay-per-course,Better,Coursera,3
+2025-08-15 12:44:00,Sam Lee,26-35,Male,edX,Hobby-Based Learning,Khan Academy,Quarterly,Excellent,edX,4
+2025-02-27 09:10:00,Phoenix Williams,46+,Male,Pluralsight,Professional Skills,Coursera,Yearly,Average,LinkedIn Learning,2
+2025-09-26 11:53:00,Drew Lee,18-25,Female,Udemy,Personal Development,Pluralsight,Monthly,Better,Pluralsight,3
+2025-04-22 15:22:00,Casey Miller,46+,Male,Khan Academy,Technical Courses,Pluralsight,Yearly,Excellent,LinkedIn Learning,4
+2025-02-08 18:47:00,Jordan Davis,46+,Male,edX,Technical Courses,Coursera,Yearly,Excellent,Udemy,4
+2025-04-12 15:07:00,Casey Khan,18-25,Female,LinkedIn Learning,Professional Skills,Udemy,Monthly,Average,Udemy,2
+2025-03-21 14:52:00,Robin Patel,18-25,Female,Khan Academy,Personal Development,LinkedIn Learning,Monthly,Better,Udemy,3
+2025-10-07 06:33:00,Casey Patel,18-25,Male,LinkedIn Learning,Professional Skills,Coursera,Free tier,Better,Udemy,3
+2025-09-09 17:35:00,Jamie Rodriguez,18-25,Male,Khan Academy,Technical Courses,Khan Academy,Free tier,Poor,edX,1
+2025-02-27 12:43:00,Charlie Smith,18-25,Female,Udemy,Personal Development,edX,Monthly,Better,Udemy,3
+2025-07-16 09:55:00,Phoenix Patel,26-35,Male,edX,Technical Courses,edX,Yearly,Better,Pluralsight,3
+2025-08-04 06:25:00,Taylor Martinez,18-25,Male,Khan Academy,Academic Subjects,Pluralsight,Yearly,Excellent,Udemy,4
+2025-09-09 04:57:00,Charlie Garcia,18-25,Male,Pluralsight,Technical Courses,edX,Monthly,Better,Udemy,3
+2025-05-17 10:00:00,Jordan Lee,36-45,Female,Coursera,Personal Development,LinkedIn Learning,Pay-per-course,Average,Pluralsight,2
+2025-10-14 16:24:00,Drew Lee,18-25,Female,Pluralsight,Personal Development,Udemy,Monthly,Poor,Coursera,1
+2025-01-29 18:15:00,River Miller,36-45,Male,Pluralsight,Technical Courses,Khan Academy,Free tier,Better,edX,3
+2025-05-25 20:30:00,Casey Khan,18-25,Male,Coursera,Technical Courses,LinkedIn Learning,Monthly,Average,Udemy,2
+2025-02-18 21:25:00,Casey Jones,18-25,Male,Pluralsight,Hobby-Based Learning,Khan Academy,Monthly,Better,Udemy,3
+2025-05-24 10:28:00,River Lee,26-35,Female,Khan Academy,Personal Development,Khan Academy,Monthly,Average,Pluralsight,2
+2025-10-14 19:06:00,Drew Patel,26-35,Male,Khan Academy,Technical Courses,Udemy,Yearly,Excellent,Udemy,4
+2025-01-25 00:30:00,Alex Davis,36-45,Male,Khan Academy,Technical Courses,Pluralsight,Pay-per-course,Excellent,Coursera,4
+2025-09-12 17:05:00,Avery Johnson,36-45,Female,Coursera,Technical Courses,edX,Pay-per-course,Better,Coursera,3
+2025-06-10 19:52:00,Taylor Lee,36-45,Male,Pluralsight,Technical Courses,Udemy,Monthly,Excellent,LinkedIn Learning,4
+2025-02-13 08:57:00,Sky Garcia,18-25,Female,Coursera,Hobby-Based Learning,LinkedIn Learning,Monthly,Better,Udemy,3
+2025-01-15 22:32:00,Winter Martinez,18-25,Male,Khan Academy,Technical Courses,Pluralsight,Monthly,Better,Udemy,3
+2025-09-23 10:51:00,Charlie Martinez,36-45,Male,Pluralsight,Technical Courses,LinkedIn Learning,Free tier,Average,Coursera,2
+2025-09-13 19:47:00,River Smith,36-45,Male,Pluralsight,Technical Courses,Pluralsight,Monthly,Better,Coursera,3
+2025-09-19 09:45:00,Charlie Williams,46+,Female,LinkedIn Learning,Language Learning,LinkedIn Learning,Quarterly,Better,LinkedIn Learning,3
+2025-05-09 05:13:00,Morgan Miller,26-35,Female,LinkedIn Learning,Personal Development,Udemy,Yearly,Excellent,Khan Academy,4
+2025-07-01 13:13:00,Charlie Garcia,18-25,Female,Udemy,Personal Development,Pluralsight,Monthly,Better,Coursera,3
+2025-01-06 14:26:00,River Patel,36-45,Male,edX,Professional Skills,Pluralsight,Monthly,Excellent,Pluralsight,4
+2025-01-17 02:05:00,Drew Smith,18-25,Female,LinkedIn Learning,Personal Development,Khan Academy,Free tier,Better,LinkedIn Learning,3
+2025-01-06 23:19:00,Robin Miller,46+,Male,Coursera,Technical Courses,Khan Academy,Monthly,Average,LinkedIn Learning,2
+2025-06-08 21:53:00,Avery Jones,36-45,Male,LinkedIn Learning,Technical Courses,Coursera,Monthly,Excellent,Udemy,4
+2025-07-26 00:43:00,Morgan Jones,26-35,Female,Udemy,Personal Development,LinkedIn Learning,Monthly,Better,edX,3
+2025-05-27 21:46:00,Robin Martinez,36-45,Male,Pluralsight,Academic Subjects,Khan Academy,Free tier,Average,LinkedIn Learning,2
+2025-10-20 11:56:00,Avery Khan,36-45,Male,Udemy,Technical Courses,Coursera,Yearly,Better,Udemy,3
+2025-09-13 06:08:00,Winter Patel,18-25,Male,Pluralsight,Technical Courses,Khan Academy,Monthly,Average,LinkedIn Learning,2
+2025-06-12 13:45:00,Charlie Lee,46+,Male,Pluralsight,Technical Courses,LinkedIn Learning,Yearly,Better,Udemy,3
+2025-10-28 10:50:00,Taylor Jones,26-35,Male,edX,Hobby-Based Learning,Pluralsight,Free tier,Better,edX,3
+2025-02-09 04:20:00,Morgan Davis,36-45,Female,LinkedIn Learning,Language Learning,edX,Yearly,Better,edX,3
+2025-05-22 19:52:00,Drew Johnson,18-25,Male,Coursera,Academic Subjects,LinkedIn Learning,Yearly,Excellent,Udemy,4
+2025-10-28 05:24:00,Jordan Hernandez,36-45,Female,Coursera,Hobby-Based Learning,Udemy,Yearly,Better,Pluralsight,3
+2025-10-03 23:53:00,Drew Rodriguez,18-25,Female,Khan Academy,Personal Development,Khan Academy,Monthly,Average,Udemy,2
+2025-10-30 16:27:00,Sam Miller,18-25,Male,Pluralsight,Technical Courses,Khan Academy,Free tier,Better,Khan Academy,3
+2025-07-05 10:54:00,Drew Rodriguez,46+,Male,Coursera,Technical Courses,Pluralsight,Yearly,Excellent,LinkedIn Learning,4
+2025-04-30 07:42:00,Jordan Patel,18-25,Male,edX,Technical Courses,Udemy,Pay-per-course,Average,Udemy,2
+2025-09-28 03:39:00,Alex Smith,18-25,Female,Pluralsight,Personal Development,Pluralsight,Monthly,Average,Udemy,2
+2025-03-13 20:50:00,Alex Garcia,46+,Male,edX,Technical Courses,Udemy,Yearly,Poor,LinkedIn Learning,1
+2025-03-22 03:53:00,Phoenix Garcia,46+,Female,Coursera,Personal Development,edX,Free tier,Poor,LinkedIn Learning,1
+2025-10-12 10:25:00,Sky Lee,26-35,Male,Coursera,Technical Courses,Khan Academy,Free tier,Excellent,Udemy,4
+2025-08-13 02:02:00,Sam Rodriguez,26-35,Female,Khan Academy,Personal Development,Khan Academy,Free tier,Better,Udemy,3
+2025-06-12 00:02:00,Drew Patel,26-35,Male,Coursera,Hobby-Based Learning,edX,Pay-per-course,Average,Pluralsight,2
+2025-04-18 21:22:00,Robin Martinez,18-25,Male,Pluralsight,Technical Courses,Coursera,Free tier,Better,Udemy,3
+2025-02-15 22:31:00,Taylor Garcia,18-25,Female,Pluralsight,Personal Development,Pluralsight,Monthly,Average,Udemy,2
+2025-04-10 10:21:00,Phoenix Lee,26-35,Female,Pluralsight,Personal Development,edX,Free tier,Excellent,Coursera,4
+2025-04-09 14:41:00,Drew Martinez,36-45,Male,Khan Academy,Technical Courses,Pluralsight,Quarterly,Excellent,LinkedIn Learning,4
+2025-06-15 07:17:00,Phoenix Lopez,36-45,Female,Khan Academy,Personal Development,LinkedIn Learning,Pay-per-course,Average,Khan Academy,2
+2025-05-19 17:15:00,Drew Davis,36-45,Female,Coursera,Personal Development,Khan Academy,Quarterly,Excellent,Pluralsight,4
+2025-05-16 18:36:00,Casey Garcia,18-25,Female,Udemy,Personal Development,Pluralsight,Free tier,Better,Udemy,3
+2025-10-02 11:02:00,Sam Jones,26-35,Female,Udemy,Personal Development,Udemy,Monthly,Average,edX,2
+2025-06-03 02:09:00,River Williams,18-25,Male,Khan Academy,Technical Courses,Pluralsight,Monthly,Average,Pluralsight,2
+2025-03-29 14:33:00,Robin Williams,26-35,Male,Coursera,Technical Courses,LinkedIn Learning,Free tier,Better,Khan Academy,3
+2025-05-26 12:01:00,Winter Jones,26-35,Male,Udemy,Personal Development,Khan Academy,Monthly,Better,Khan Academy,3
+2025-10-08 08:12:00,Morgan Patel,36-45,Female,Coursera,Personal Development,edX,Pay-per-course,Excellent,Coursera,4
+2025-08-24 06:49:00,Avery Williams,18-25,Female,Coursera,Personal Development,LinkedIn Learning,Monthly,Better,edX,3
+2025-04-04 17:32:00,Alex Garcia,18-25,Male,Coursera,Technical Courses,Khan Academy,Monthly,Excellent,Udemy,4
+2025-02-07 04:54:00,Jordan Brown,18-25,Male,LinkedIn Learning,Technical Courses,Pluralsight,Monthly,Better,Udemy,3
+2025-04-18 08:56:00,Drew Jones,36-45,Female,Pluralsight,Personal Development,Coursera,Pay-per-course,Excellent,Udemy,4
+2025-06-14 06:10:00,River Brown,26-35,Other,Coursera,Language Learning,Coursera,Monthly,Better,Coursera,3
+2025-03-08 16:02:00,Jordan Patel,18-25,Female,LinkedIn Learning,Personal Development,Udemy,Monthly,Average,Coursera,2
+2025-08-27 04:33:00,Winter Hernandez,18-25,Male,Khan Academy,Technical Courses,Khan Academy,Quarterly,Better,Pluralsight,3
+2025-03-23 17:32:00,Taylor Lee,36-45,Male,Udemy,Technical Courses,Coursera,Free tier,Excellent,Pluralsight,4
+2025-01-11 10:49:00,Jordan Martinez,18-25,Male,Pluralsight,Technical Courses,edX,Monthly,Poor,Udemy,1
+2025-03-22 02:18:00,Robin Brown,36-45,Female,Udemy,Personal Development,Khan Academy,Pay-per-course,Excellent,LinkedIn Learning,4
+2025-10-17 05:29:00,Sam Davis,36-45,Male,Pluralsight,Professional Skills,edX,Pay-per-course,Average,LinkedIn Learning,2
+2025-07-25 18:26:00,Avery Johnson,18-25,Female,Udemy,Personal Development,edX,Monthly,Better,Udemy,3
+2025-03-18 23:06:00,Phoenix Lee,18-25,Male,Pluralsight,Technical Courses,Coursera,Monthly,Excellent,Udemy,4
+2025-03-28 23:32:00,Drew Khan,46+,Female,Udemy,Personal Development,Khan Academy,Yearly,Average,LinkedIn Learning,2
+2025-04-11 23:30:00,Morgan Garcia,18-25,Female,Udemy,Academic Subjects,Pluralsight,Monthly,Average,Udemy,2
+2025-04-17 22:20:00,Robin Brown,18-25,Female,Udemy,Personal Development,LinkedIn Learning,Yearly,Better,Udemy,3
+2025-05-29 18:51:00,Avery Miller,36-45,Male,Udemy,Technical Courses,Coursera,Monthly,Excellent,edX,4
+2025-08-21 06:49:00,Phoenix Martinez,46+,Male,Khan Academy,Technical Courses,Coursera,Yearly,Poor,LinkedIn Learning,1
+2025-09-28 15:45:00,Casey Rodriguez,46+,Male,Coursera,Academic Subjects,Pluralsight,Free tier,Excellent,LinkedIn Learning,4
+2025-04-26 14:53:00,Charlie Hernandez,36-45,Female,edX,Personal Development,Khan Academy,Monthly,Average,edX,2
+2025-02-18 01:07:00,Sky Jones,18-25,Female,LinkedIn Learning,Personal Development,Khan Academy,Monthly,Excellent,Udemy,4
+2025-03-04 11:56:00,Charlie Rodriguez,18-25,Female,edX,Hobby-Based Learning,edX,Quarterly,Excellent,Udemy,4
+2025-06-26 12:41:00,Drew Garcia,36-45,Female,edX,Professional Skills,Pluralsight,Yearly,Better,LinkedIn Learning,3
+2025-02-26 16:22:00,Sam Jones,26-35,Female,Pluralsight,Personal Development,Pluralsight,Yearly,Better,Coursera,3
+2025-01-14 10:17:00,Jordan Johnson,26-35,Male,Coursera,Technical Courses,Khan Academy,Free tier,Better,Khan Academy,3
+2025-02-24 01:00:00,Jamie Brown,46+,Female,Pluralsight,Personal Development,edX,Yearly,Better,Khan Academy,3
+2025-09-18 07:25:00,Sam Patel,18-25,Male,Coursera,Technical Courses,Coursera,Monthly,Poor,Udemy,1
+2025-08-08 10:55:00,Alex Rodriguez,26-35,Male,Coursera,Technical Courses,Udemy,Yearly,Poor,edX,1
+2025-07-18 08:49:00,Charlie Williams,18-25,Female,Udemy,Professional Skills,LinkedIn Learning,Monthly,Poor,Udemy,1
+2025-03-22 07:18:00,Alex Brown,26-35,Male,Khan Academy,Academic Subjects,Coursera,Monthly,Better,Coursera,3
+2025-02-25 00:47:00,Alex Lee,18-25,Male,Udemy,Technical Courses,Khan Academy,Pay-per-course,Average,LinkedIn Learning,2
+2025-10-04 00:55:00,Sam Khan,18-25,Female,Khan Academy,Personal Development,LinkedIn Learning,Monthly,Better,LinkedIn Learning,3
+2025-03-24 08:08:00,Sam Patel,18-25,Male,Pluralsight,Technical Courses,Udemy,Monthly,Excellent,Udemy,4
+2025-04-11 07:28:00,Sam Johnson,26-35,Female,Khan Academy,Personal Development,Udemy,Yearly,Average,Khan Academy,2
+2025-09-20 02:43:00,River Patel,36-45,Male,Pluralsight,Academic Subjects,edX,Free tier,Better,Coursera,3
+2025-10-19 11:47:00,Taylor Brown,26-35,Male,edX,Personal Development,LinkedIn Learning,Quarterly,Better,LinkedIn Learning,3
+2025-01-14 08:02:00,Phoenix Brown,46+,Male,edX,Language Learning,edX,Yearly,Excellent,LinkedIn Learning,4
+2025-05-07 16:31:00,Morgan Khan,18-25,Male,Khan Academy,Hobby-Based Learning,Coursera,Monthly,Excellent,Udemy,4
+2025-03-03 19:20:00,Jordan Williams,18-25,Female,Khan Academy,Personal Development,Pluralsight,Quarterly,Excellent,Khan Academy,4
+2025-03-11 04:25:00,Sam Jones,36-45,Male,Pluralsight,Technical Courses,Pluralsight,Monthly,Excellent,Pluralsight,4
+2025-03-04 09:31:00,Morgan Patel,18-25,Female,Udemy,Personal Development,Pluralsight,Monthly,Poor,Udemy,1
+2025-04-05 12:53:00,Alex Smith,46+,Male,Pluralsight,Technical Courses,LinkedIn Learning,Yearly,Excellent,LinkedIn Learning,4
+2025-04-20 03:39:00,Jamie Garcia,18-25,Female,Udemy,Personal Development,Pluralsight,Monthly,Better,Udemy,3
+2025-10-02 21:00:00,Sky Khan,46+,Female,edX,Personal Development,Coursera,Yearly,Average,LinkedIn Learning,2
+2025-01-05 00:21:00,Sam Martinez,18-25,Female,Coursera,Personal Development,edX,Monthly,Excellent,Udemy,4
+2025-09-05 05:49:00,Avery Miller,36-45,Male,Khan Academy,Technical Courses,LinkedIn Learning,Free tier,Average,Coursera,2
+2025-09-20 14:51:00,Taylor Brown,26-35,Male,Udemy,Language Learning,edX,Quarterly,Better,LinkedIn Learning,3
+2025-03-13 16:42:00,Charlie Smith,46+,Male,Pluralsight,Technical Courses,LinkedIn Learning,Yearly,Average,LinkedIn Learning,2
+2025-06-19 05:29:00,Phoenix Khan,18-25,Female,edX,Personal Development,edX,Monthly,Better,Udemy,3
+2025-01-25 06:58:00,Avery Hernandez,26-35,Male,Udemy,Technical Courses,Udemy,Monthly,Better,Pluralsight,3
+2025-08-20 05:57:00,Sky Smith,46+,Female,Pluralsight,Personal Development,edX,Yearly,Better,LinkedIn Learning,3
+2025-10-08 01:18:00,Sam Rodriguez,26-35,Female,Khan Academy,Personal Development,Pluralsight,Monthly,Better,LinkedIn Learning,3
+2025-08-31 12:32:00,Sky Khan,26-35,Male,Khan Academy,Technical Courses,Udemy,Pay-per-course,Average,edX,2
+2025-02-01 07:15:00,Winter Martinez,26-35,Female,LinkedIn Learning,Personal Development,edX,Free tier,Excellent,Pluralsight,4
+2025-10-06 23:03:00,Alex Lopez,26-35,Male,Coursera,Technical Courses,LinkedIn Learning,Yearly,Average,Coursera,2
+2025-08-31 12:55:00,Sky Khan,26-35,Male,LinkedIn Learning,Technical Courses,LinkedIn Learning,Quarterly,Better,Pluralsight,3
+2025-01-10 03:06:00,Alex Lopez,26-35,Female,edX,Academic Subjects,LinkedIn Learning,Pay-per-course,Excellent,LinkedIn Learning,4
+2025-06-17 07:46:00,Sky Hernandez,46+,Female,Udemy,Personal Development,Khan Academy,Yearly,Excellent,LinkedIn Learning,4
+2025-05-08 12:21:00,Sam Rodriguez,18-25,Female,edX,Personal Development,Coursera,Free tier,Better,Udemy,3
+2025-01-02 05:29:00,Casey Rodriguez,18-25,Male,Pluralsight,Hobby-Based Learning,LinkedIn Learning,Monthly,Better,Udemy,3
+2025-02-28 16:15:00,Charlie Jones,46+,Male,Khan Academy,Technical Courses,Udemy,Yearly,Excellent,LinkedIn Learning,4
+2025-03-23 09:48:00,Winter Johnson,36-45,Female,LinkedIn Learning,Personal Development,LinkedIn Learning,Quarterly,Excellent,Pluralsight,4
+2025-10-11 06:37:00,Charlie Lopez,26-35,Female,LinkedIn Learning,Hobby-Based Learning,Khan Academy,Pay-per-course,Better,Coursera,3
+2025-06-03 21:04:00,Taylor Rodriguez,26-35,Female,LinkedIn Learning,Personal Development,Pluralsight,Pay-per-course,Average,Pluralsight,2
+2025-10-21 09:59:00,Alex Jones,18-25,Male,edX,Personal Development,Udemy,Monthly,Average,Coursera,2
+2025-04-19 22:22:00,Winter Martinez,18-25,Female,Khan Academy,Personal Development,Khan Academy,Monthly,Average,Udemy,2
+2025-05-31 05:55:00,Taylor Miller,26-35,Male,Udemy,Professional Skills,Pluralsight,Yearly,Better,LinkedIn Learning,3
+2025-05-19 08:11:00,Jamie Lopez,18-25,Male,Pluralsight,Technical Courses,Udemy,Monthly,Poor,Udemy,1
+2025-06-20 02:40:00,Avery Garcia,26-35,Female,Udemy,Personal Development,edX,Pay-per-course,Better,Pluralsight,3
+2025-07-08 03:21:00,Jordan Miller,18-25,Male,edX,Personal Development,Coursera,Monthly,Average,Khan Academy,2
+2025-04-14 22:11:00,Sam Smith,46+,Female,Pluralsight,Academic Subjects,Coursera,Yearly,Average,LinkedIn Learning,2
+2025-04-08 10:09:00,Robin Davis,46+,Male,LinkedIn Learning,Technical Courses,Khan Academy,Yearly,Excellent,Coursera,4
